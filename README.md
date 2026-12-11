@@ -1,7 +1,5 @@
 <!-- Animated Monochrome Wave Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=200&section=header&text=dodi213&fontSize=55&fontColor=f0f6fc&animation=fadeIn&fontAlignY=38&desc=42%20Lausanne%20%7C%20Systems%20%26%20Artificial%20Intelligence&descAlignY=58&descSize=16" width="100%" alt="Header Banner"/>
-</div>
+
 
 <!-- Typing SVG Subheader -->
 <div align="center">
