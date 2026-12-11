@@ -20,10 +20,10 @@
   <a href="https://42lausanne.ch">
     <img src="https://img.shields.io/badge/42_Lausanne-Student-161b22?style=for-the-badge&logo=42&logoColor=f0f6fc" alt="42 Lausanne" />
   </a>
-  <a href="https://linkedin.com/in/your-username">
+  <a href="https://linkedin.com/in/mouhammad-haroud-156100274/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=f0f6fc" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:mouhammad.haroud@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-161b22?style=for-the-badge&logo=gmail&logoColor=f0f6fc" alt="Email" />
   </a>
 </div>
